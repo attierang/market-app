@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T03:16:39.112Z",
+  "updated_at": "2026-12-03T02:53:04.781Z",
   "count": 50,
   "data": [
     {
@@ -8,10 +8,10 @@
       "report_nm": "주식등의대량보유상황보고서(약식)",
       "rcept_dt": "20261102",
       "flr_nm": "국민연금공단",
-      "ratio": 6.85,
-      "change": -2.21,
-      "stock_count": 95813,
-      "type": "sell"
+      "ratio": 42.53,
+      "change": 1.03,
+      "stock_count": 44657,
+      "type": "buy"
     },
     {
       "corp_name": "현대로템",
@@ -107,9 +107,9 @@
       "report_nm": "주식등의대량보유상황보고서(약식)",
       "rcept_dt": "20261002",
       "flr_nm": "국민연금공단",
-      "ratio": 10.43,
-      "change": 1,
-      "stock_count": 128328,
+      "ratio": 11.53,
+      "change": 1.1,
+      "stock_count": 140890,
       "type": "buy"
     },
     {
@@ -131,7 +131,7 @@
       "flr_nm": "국민연금공단",
       "ratio": 45.57,
       "change": 0,
-      "stock_count": 3000,
+      "stock_count": 5000,
       "type": "buy"
     },
     {
@@ -206,9 +206,9 @@
       "report_nm": "주식등의대량보유상황보고서(약식)",
       "rcept_dt": "20261002",
       "flr_nm": "국민연금공단",
-      "ratio": 8.36,
-      "change": 1.04,
-      "stock_count": 3813498,
+      "ratio": 34.32,
+      "change": 0,
+      "stock_count": 3005,
       "type": "buy"
     },
     {
