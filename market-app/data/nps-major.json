@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T02:53:04.781Z",
+  "updated_at": "2026-12-04T03:46:46.137Z",
   "count": 50,
   "data": [
     {
@@ -162,9 +162,9 @@
       "report_nm": "주식등의대량보유상황보고서(약식)",
       "rcept_dt": "20261002",
       "flr_nm": "국민연금공단",
-      "ratio": 5.01,
-      "change": 0.04,
-      "stock_count": 3970,
+      "ratio": 16.38,
+      "change": 0,
+      "stock_count": 0,
       "type": "buy"
     },
     {
@@ -239,10 +239,10 @@
       "report_nm": "주식등의대량보유상황보고서(약식)",
       "rcept_dt": "20261002",
       "flr_nm": "국민연금공단",
-      "ratio": 49.34,
-      "change": 0.02,
-      "stock_count": 5000,
-      "type": "buy"
+      "ratio": 10.15,
+      "change": -1.04,
+      "stock_count": 217827,
+      "type": "sell"
     },
     {
       "corp_name": "CJ",
