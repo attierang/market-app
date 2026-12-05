@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T03:15:35.738Z",
+  "updated_at": "2026-12-05T12:24:48.770Z",
   "count": 50,
   "data": [
     {
@@ -360,9 +360,9 @@
       "report_nm": "주식등의대량보유상황보고서(약식)",
       "rcept_dt": "20261002",
       "flr_nm": "국민연금공단",
-      "ratio": 53.2,
-      "change": 0,
-      "stock_count": 0,
+      "ratio": 53.23,
+      "change": 0.03,
+      "stock_count": 20000,
       "type": "buy"
     },
     {
