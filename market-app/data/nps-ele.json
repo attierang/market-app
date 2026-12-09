@@ -1,7 +1,40 @@
 {
-  "updated_at": "2026-12-08T20:43:58.589Z",
+  "updated_at": "2026-12-09T05:17:02.468Z",
   "count": 50,
   "data": [
+    {
+      "corp_name": "NC",
+      "stock_code": "036570",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261209",
+      "flr_nm": "국민연금공단",
+      "ratio": 0.007,
+      "change": 0.001,
+      "stock_count": 204,
+      "type": "buy"
+    },
+    {
+      "corp_name": "현대해상",
+      "stock_code": "001450",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261209",
+      "flr_nm": "국민연금공단",
+      "ratio": 0,
+      "change": 0,
+      "stock_count": 768,
+      "type": "buy"
+    },
+    {
+      "corp_name": "대덕전자",
+      "stock_code": "353200",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261209",
+      "flr_nm": "국민연금공단",
+      "ratio": 0,
+      "change": 0,
+      "stock_count": 678,
+      "type": "buy"
+    },
     {
       "corp_name": "현대엘리베이터",
       "stock_code": "017800",
@@ -382,9 +415,9 @@
       "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
       "rcept_dt": "20261028",
       "flr_nm": "국민연금공단",
-      "ratio": 0,
+      "ratio": 0.02,
       "change": 0,
-      "stock_count": 3087,
+      "stock_count": 1499,
       "type": "buy"
     },
     {
@@ -513,39 +546,6 @@
       "stock_code": "007660",
       "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
       "rcept_dt": "20261012",
-      "flr_nm": "국민연금공단",
-      "ratio": 10.11,
-      "change": 10.11,
-      "stock_count": 6394970,
-      "type": "buy"
-    },
-    {
-      "corp_name": "두산",
-      "stock_code": "000150",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcept_dt": "20261007",
-      "flr_nm": "국민연금공단",
-      "ratio": 6.05,
-      "change": 0.06,
-      "stock_count": 12296,
-      "type": "buy"
-    },
-    {
-      "corp_name": "대한항공",
-      "stock_code": "003490",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcept_dt": "20261007",
-      "flr_nm": "국민연금공단",
-      "ratio": 0,
-      "change": 0,
-      "stock_count": 114,
-      "type": "buy"
-    },
-    {
-      "corp_name": "이수페타시스",
-      "stock_code": "007660",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcept_dt": "20261007",
       "flr_nm": "국민연금공단",
       "ratio": 10.11,
       "change": 10.11,
