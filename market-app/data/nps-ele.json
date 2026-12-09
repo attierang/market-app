@@ -1,7 +1,40 @@
 {
-  "updated_at": "2026-12-09T05:17:02.468Z",
+  "updated_at": "2026-12-09T19:14:03.031Z",
   "count": 50,
   "data": [
+    {
+      "corp_name": "파라다이스",
+      "stock_code": "034230",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261209",
+      "flr_nm": "국민연금공단",
+      "ratio": 0.01,
+      "change": 0.01,
+      "stock_count": 6000,
+      "type": "buy"
+    },
+    {
+      "corp_name": "LIG디펜스앤에어로스페이스",
+      "stock_code": "079550",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261209",
+      "flr_nm": "국민연금공단",
+      "ratio": 0,
+      "change": 0,
+      "stock_count": 100,
+      "type": "buy"
+    },
+    {
+      "corp_name": "두산",
+      "stock_code": "000150",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261209",
+      "flr_nm": "국민연금공단",
+      "ratio": 6.05,
+      "change": 0.06,
+      "stock_count": 12296,
+      "type": "buy"
+    },
     {
       "corp_name": "NC",
       "stock_code": "036570",
@@ -517,39 +550,6 @@
       "ratio": 0,
       "change": 0,
       "stock_count": 114,
-      "type": "buy"
-    },
-    {
-      "corp_name": "NC",
-      "stock_code": "036570",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcept_dt": "20261012",
-      "flr_nm": "국민연금공단",
-      "ratio": 0.007,
-      "change": 0.001,
-      "stock_count": 204,
-      "type": "buy"
-    },
-    {
-      "corp_name": "비에이치",
-      "stock_code": "090460",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcept_dt": "20261012",
-      "flr_nm": "국민연금공단",
-      "ratio": 21.23,
-      "change": 0.09,
-      "stock_count": 32000,
-      "type": "buy"
-    },
-    {
-      "corp_name": "이수페타시스",
-      "stock_code": "007660",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcept_dt": "20261012",
-      "flr_nm": "국민연금공단",
-      "ratio": 10.11,
-      "change": 10.11,
-      "stock_count": 6394970,
       "type": "buy"
     }
   ]
