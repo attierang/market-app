@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T19:14:03.030Z",
+  "updated_at": "2026-12-10T08:28:25.633Z",
   "count": 50,
   "data": [
     {
@@ -162,10 +162,10 @@
       "report_nm": "주식등의대량보유상황보고서(약식)",
       "rcept_dt": "20261002",
       "flr_nm": "국민연금공단",
-      "ratio": 3.96,
-      "change": -1.34,
-      "stock_count": 151581,
-      "type": "sell"
+      "ratio": 6.05,
+      "change": 1.01,
+      "stock_count": 114371,
+      "type": "buy"
     },
     {
       "corp_name": "빙그레",
