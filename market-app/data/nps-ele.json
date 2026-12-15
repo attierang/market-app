@@ -1,7 +1,40 @@
 {
-  "updated_at": "2026-12-14T23:04:49.985Z",
+  "updated_at": "2026-12-15T16:57:27.561Z",
   "count": 50,
   "data": [
+    {
+      "corp_name": "삼성E&A",
+      "stock_code": "028050",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261215",
+      "flr_nm": "국민연금공단",
+      "ratio": 0.02,
+      "change": 0,
+      "stock_count": 1499,
+      "type": "buy"
+    },
+    {
+      "corp_name": "두산",
+      "stock_code": "000150",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261215",
+      "flr_nm": "국민연금공단",
+      "ratio": 6.05,
+      "change": 0.06,
+      "stock_count": 12296,
+      "type": "buy"
+    },
+    {
+      "corp_name": "롯데쇼핑",
+      "stock_code": "023530",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261215",
+      "flr_nm": "국민연금공단",
+      "ratio": 0,
+      "change": 0,
+      "stock_count": 195,
+      "type": "buy"
+    },
     {
       "corp_name": "파라다이스",
       "stock_code": "034230",
@@ -517,39 +550,6 @@
       "ratio": 45.12,
       "change": 4.17,
       "stock_count": 5987768,
-      "type": "buy"
-    },
-    {
-      "corp_name": "대한항공",
-      "stock_code": "003490",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcept_dt": "20261015",
-      "flr_nm": "국민연금공단",
-      "ratio": 0,
-      "change": 0,
-      "stock_count": 114,
-      "type": "buy"
-    },
-    {
-      "corp_name": "이수페타시스",
-      "stock_code": "007660",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcept_dt": "20261012",
-      "flr_nm": "국민연금공단",
-      "ratio": 10.11,
-      "change": 10.11,
-      "stock_count": 6394970,
-      "type": "buy"
-    },
-    {
-      "corp_name": "대한항공",
-      "stock_code": "003490",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcept_dt": "20261012",
-      "flr_nm": "국민연금공단",
-      "ratio": 0,
-      "change": 0,
-      "stock_count": 114,
       "type": "buy"
     }
   ]

@@ -1,7 +1,18 @@
 {
-  "updated_at": "2026-12-14T23:04:49.984Z",
+  "updated_at": "2026-12-15T16:57:27.560Z",
   "count": 50,
   "data": [
+    {
+      "corp_name": "현대건설",
+      "stock_code": "000720",
+      "report_nm": "주식등의대량보유상황보고서(약식)",
+      "rcept_dt": "20261215",
+      "flr_nm": "국민연금공단",
+      "ratio": 9.07,
+      "change": 2.2,
+      "stock_count": 2444861,
+      "type": "buy"
+    },
     {
       "corp_name": "효성티앤씨",
       "stock_code": "298020",
@@ -539,17 +550,6 @@
       "ratio": 45.96,
       "change": 45.96,
       "stock_count": 44529818,
-      "type": "buy"
-    },
-    {
-      "corp_name": "아모레퍼시픽",
-      "stock_code": "090430",
-      "report_nm": "주식등의대량보유상황보고서(약식)",
-      "rcept_dt": "20261002",
-      "flr_nm": "국민연금공단",
-      "ratio": 7.42,
-      "change": 1.02,
-      "stock_count": 596757,
       "type": "buy"
     }
   ]
