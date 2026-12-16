@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T02:44:18.906Z",
+  "updated_at": "2026-12-16T14:07:13.036Z",
   "date": "20261216",
   "source": "KIS API",
   "note": "외국인/기관 순매수·순매도 상위 (KOSPI)",
@@ -8,140 +8,140 @@
       "rank": 1,
       "code": "252670",
       "name": "KODEX 200선물인버스2X",
-      "price": "117",
-      "direction": "up"
+      "price": "115",
+      "direction": "down"
     },
     {
       "rank": 2,
       "code": "114800",
       "name": "KODEX 인버스",
-      "price": "1325",
+      "price": "1315",
       "direction": "down"
     },
     {
       "rank": 3,
       "code": "252710",
       "name": "TIGER 200선물인버스2X",
-      "price": "128",
-      "direction": "up"
+      "price": "125",
+      "direction": "down"
     },
     {
       "rank": 4,
-      "code": "462330",
-      "name": "KODEX 2차전지산업레버리지",
-      "price": "749",
-      "direction": "up"
+      "code": "233740",
+      "name": "KODEX 코스닥150레버리지",
+      "price": "4360",
+      "direction": "down"
     },
     {
       "rank": 5,
-      "code": "233740",
-      "name": "KODEX 코스닥150레버리지",
-      "price": "4340",
-      "direction": "down"
+      "code": "462330",
+      "name": "KODEX 2차전지산업레버리지",
+      "price": "756",
+      "direction": "up"
     },
     {
       "rank": 6,
       "code": "251340",
       "name": "KODEX 코스닥150선물인버스",
-      "price": "2665",
+      "price": "2655",
       "direction": "up"
     },
     {
       "rank": 7,
+      "code": "008970",
+      "name": "KBI동양철관",
+      "price": "1461",
+      "direction": "up"
+    },
+    {
+      "rank": 8,
+      "code": "229200",
+      "name": "KODEX 코스닥150",
+      "price": "11710",
+      "direction": "down"
+    },
+    {
+      "rank": 9,
+      "code": "0193T0",
+      "name": "KODEX SK하이닉스단일종목레버리지",
+      "price": "4065",
+      "direction": "up"
+    },
+    {
+      "rank": 10,
+      "code": "Q530107",
+      "name": "삼성 인버스 2X 코스닥150 선물 ETN",
+      "price": "1885",
+      "direction": "up"
+    },
+    {
+      "rank": 11,
       "code": "360750",
       "name": "TIGER 미국S&P500",
       "price": "23220",
       "direction": "down"
     },
     {
-      "rank": 8,
-      "code": "229200",
-      "name": "KODEX 코스닥150",
-      "price": "11700",
-      "direction": "down"
-    },
-    {
-      "rank": 9,
-      "code": "008970",
-      "name": "KBI동양철관",
-      "price": "1306",
+      "rank": 12,
+      "code": "122630",
+      "name": "KODEX 레버리지",
+      "price": "51225",
       "direction": "up"
     },
     {
-      "rank": 10,
+      "rank": 13,
       "code": "379800",
       "name": "KODEX 미국S&P500",
       "price": "21050",
       "direction": "down"
     },
     {
-      "rank": 11,
-      "code": "379810",
-      "name": "KODEX 미국나스닥100",
-      "price": "23125",
-      "direction": "down"
-    },
-    {
-      "rank": 12,
-      "code": "Q530107",
-      "name": "삼성 인버스 2X 코스닥150 선물 ETN",
-      "price": "1887",
-      "direction": "up"
-    },
-    {
-      "rank": 13,
-      "code": "0193T0",
-      "name": "KODEX SK하이닉스단일종목레버리지",
-      "price": "3945",
-      "direction": "up"
-    },
-    {
       "rank": 14,
-      "code": "122630",
-      "name": "KODEX 레버리지",
-      "price": "50380",
-      "direction": "up"
+      "code": "0197X0",
+      "name": "SOL SK하이닉스선물단일종목인버스2X",
+      "price": "8230",
+      "direction": "down"
     },
     {
       "rank": 15,
-      "code": "462860",
-      "name": "더즌",
-      "price": "2995",
-      "direction": "up"
+      "code": "379810",
+      "name": "KODEX 미국나스닥100",
+      "price": "23195",
+      "direction": "down"
     },
     {
       "rank": 16,
-      "code": "289080",
-      "name": "SV인베스트먼트",
-      "price": "2880",
-      "direction": "down"
+      "code": "462860",
+      "name": "더즌",
+      "price": "2980",
+      "direction": "up"
     },
     {
       "rank": 17,
-      "code": "0197X0",
-      "name": "SOL SK하이닉스선물단일종목인버스2X",
-      "price": "8460",
-      "direction": "down"
+      "code": "069500",
+      "name": "KODEX 200",
+      "price": "78300",
+      "direction": "up"
     },
     {
       "rank": 18,
-      "code": "0195S0",
-      "name": "TIGER SK하이닉스단일종목레버리지",
-      "price": "3350",
+      "code": "488080",
+      "name": "TIGER 반도체TOP10레버리지",
+      "price": "13545",
       "direction": "up"
     },
     {
       "rank": 19,
-      "code": "004540",
-      "name": "깨끗한나라",
-      "price": "1897",
+      "code": "0195S0",
+      "name": "TIGER SK하이닉스단일종목레버리지",
+      "price": "3445",
       "direction": "up"
     },
     {
       "rank": 20,
-      "code": "0148J0",
-      "name": "TIGER 코리아휴머노이드로봇산업",
-      "price": "9805",
+      "code": "Q520099",
+      "name": "미래에셋 인버스 2X 반도체 ETN",
+      "price": "4710",
       "direction": "down"
     }
   ],
@@ -150,140 +150,140 @@
       "rank": 1,
       "code": "252670",
       "name": "KODEX 200선물인버스2X",
-      "price": "117",
-      "direction": "up"
+      "price": "115",
+      "direction": "down"
     },
     {
       "rank": 2,
       "code": "114800",
       "name": "KODEX 인버스",
-      "price": "1326",
+      "price": "1315",
       "direction": "down"
     },
     {
       "rank": 3,
       "code": "252710",
       "name": "TIGER 200선물인버스2X",
-      "price": "128",
-      "direction": "up"
+      "price": "125",
+      "direction": "down"
     },
     {
       "rank": 4,
-      "code": "462330",
-      "name": "KODEX 2차전지산업레버리지",
-      "price": "749",
-      "direction": "up"
+      "code": "233740",
+      "name": "KODEX 코스닥150레버리지",
+      "price": "4360",
+      "direction": "down"
     },
     {
       "rank": 5,
-      "code": "233740",
-      "name": "KODEX 코스닥150레버리지",
-      "price": "4335",
-      "direction": "down"
+      "code": "462330",
+      "name": "KODEX 2차전지산업레버리지",
+      "price": "756",
+      "direction": "up"
     },
     {
       "rank": 6,
       "code": "251340",
       "name": "KODEX 코스닥150선물인버스",
-      "price": "2665",
+      "price": "2655",
       "direction": "up"
     },
     {
       "rank": 7,
+      "code": "008970",
+      "name": "KBI동양철관",
+      "price": "1461",
+      "direction": "up"
+    },
+    {
+      "rank": 8,
+      "code": "229200",
+      "name": "KODEX 코스닥150",
+      "price": "11710",
+      "direction": "down"
+    },
+    {
+      "rank": 9,
+      "code": "0193T0",
+      "name": "KODEX SK하이닉스단일종목레버리지",
+      "price": "4065",
+      "direction": "up"
+    },
+    {
+      "rank": 10,
+      "code": "Q530107",
+      "name": "삼성 인버스 2X 코스닥150 선물 ETN",
+      "price": "1885",
+      "direction": "up"
+    },
+    {
+      "rank": 11,
       "code": "360750",
       "name": "TIGER 미국S&P500",
       "price": "23220",
       "direction": "down"
     },
     {
-      "rank": 8,
-      "code": "229200",
-      "name": "KODEX 코스닥150",
-      "price": "11700",
-      "direction": "down"
-    },
-    {
-      "rank": 9,
-      "code": "008970",
-      "name": "KBI동양철관",
-      "price": "1306",
+      "rank": 12,
+      "code": "122630",
+      "name": "KODEX 레버리지",
+      "price": "51225",
       "direction": "up"
     },
     {
-      "rank": 10,
+      "rank": 13,
       "code": "379800",
       "name": "KODEX 미국S&P500",
       "price": "21050",
       "direction": "down"
     },
     {
-      "rank": 11,
-      "code": "379810",
-      "name": "KODEX 미국나스닥100",
-      "price": "23125",
-      "direction": "down"
-    },
-    {
-      "rank": 12,
-      "code": "Q530107",
-      "name": "삼성 인버스 2X 코스닥150 선물 ETN",
-      "price": "1887",
-      "direction": "up"
-    },
-    {
-      "rank": 13,
-      "code": "0193T0",
-      "name": "KODEX SK하이닉스단일종목레버리지",
-      "price": "3945",
-      "direction": "up"
-    },
-    {
       "rank": 14,
-      "code": "122630",
-      "name": "KODEX 레버리지",
-      "price": "50380",
-      "direction": "up"
+      "code": "0197X0",
+      "name": "SOL SK하이닉스선물단일종목인버스2X",
+      "price": "8230",
+      "direction": "down"
     },
     {
       "rank": 15,
-      "code": "462860",
-      "name": "더즌",
-      "price": "2995",
-      "direction": "up"
+      "code": "379810",
+      "name": "KODEX 미국나스닥100",
+      "price": "23195",
+      "direction": "down"
     },
     {
       "rank": 16,
-      "code": "289080",
-      "name": "SV인베스트먼트",
-      "price": "2880",
-      "direction": "down"
+      "code": "462860",
+      "name": "더즌",
+      "price": "2980",
+      "direction": "up"
     },
     {
       "rank": 17,
-      "code": "0197X0",
-      "name": "SOL SK하이닉스선물단일종목인버스2X",
-      "price": "8460",
-      "direction": "down"
+      "code": "069500",
+      "name": "KODEX 200",
+      "price": "78300",
+      "direction": "up"
     },
     {
       "rank": 18,
-      "code": "0195S0",
-      "name": "TIGER SK하이닉스단일종목레버리지",
-      "price": "3350",
+      "code": "488080",
+      "name": "TIGER 반도체TOP10레버리지",
+      "price": "13545",
       "direction": "up"
     },
     {
       "rank": 19,
-      "code": "004540",
-      "name": "깨끗한나라",
-      "price": "1897",
+      "code": "0195S0",
+      "name": "TIGER SK하이닉스단일종목레버리지",
+      "price": "3445",
       "direction": "up"
     },
     {
       "rank": 20,
-      "code": "0148J0",
-      "name": "TIGER 코리아휴머노이드로봇산업",
-      "price": "9800",
+      "code": "Q520099",
+      "name": "미래에셋 인버스 2X 반도체 ETN",
+      "price": "4710",
       "direction": "down"
     }
   ],
@@ -292,141 +292,141 @@
       "rank": 1,
       "code": "252670",
       "name": "KODEX 200선물인버스2X",
-      "price": "117",
-      "direction": "up"
+      "price": "115",
+      "direction": "down"
     },
     {
       "rank": 2,
-      "code": "252710",
-      "name": "TIGER 200선물인버스2X",
-      "price": "128",
-      "direction": "up"
+      "code": "114800",
+      "name": "KODEX 인버스",
+      "price": "1315",
+      "direction": "down"
     },
     {
       "rank": 3,
-      "code": "114800",
-      "name": "KODEX 인버스",
-      "price": "1326",
-      "direction": "down"
+      "code": "251340",
+      "name": "KODEX 코스닥150선물인버스",
+      "price": "2655",
+      "direction": "up"
     },
     {
       "rank": 4,
       "code": "000700",
       "name": "유수홀딩스",
-      "price": "12840",
+      "price": "12830",
       "direction": "up"
     },
     {
       "rank": 5,
-      "code": "123310",
-      "name": "TIGER 인버스",
-      "price": "1473",
+      "code": "Q520099",
+      "name": "미래에셋 인버스 2X 반도체 ETN",
+      "price": "4710",
       "direction": "down"
     },
     {
       "rank": 6,
-      "code": "251340",
-      "name": "KODEX 코스닥150선물인버스",
-      "price": "2665",
+      "code": "271050",
+      "name": "KODEX WTI원유선물인버스(H)",
+      "price": "1967",
       "direction": "up"
     },
     {
       "rank": 7,
-      "code": "089860",
-      "name": "롯데렌탈",
-      "price": "58300",
-      "direction": "up"
+      "code": "0197X0",
+      "name": "SOL SK하이닉스선물단일종목인버스2X",
+      "price": "8230",
+      "direction": "down"
     },
     {
       "rank": 8,
-      "code": "271050",
-      "name": "KODEX WTI원유선물인버스(H)",
-      "price": "1966",
+      "code": "Q520057",
+      "name": "미래에셋 인버스 2X 코스닥150 선물 ETN",
+      "price": "1889",
       "direction": "up"
     },
     {
       "rank": 9,
-      "code": "462330",
-      "name": "KODEX 2차전지산업레버리지",
-      "price": "749",
+      "code": "008970",
+      "name": "KBI동양철관",
+      "price": "1461",
       "direction": "up"
     },
     {
       "rank": 10,
-      "code": "424960",
-      "name": "스마트레이더시스템",
-      "price": "3705",
+      "code": "345290",
+      "name": "영광와이케이엠씨",
+      "price": "9510",
       "direction": "up"
     },
     {
       "rank": 11,
-      "code": "0219E0",
-      "name": "KODEX 200커버드콜액티브",
-      "price": "5562",
+      "code": "412570",
+      "name": "TIGER 2차전지TOP10레버리지",
+      "price": "880",
       "direction": "up"
     },
     {
       "rank": 12,
-      "code": "Q530031",
-      "name": "삼성 레버리지 WTI원유 선물 ETN",
-      "price": "2175",
-      "direction": "down"
-    },
-    {
-      "rank": 13,
       "code": "0162M0",
       "name": "KODEX 금융채1~2년(AA-이상)PLUS액티브",
       "price": "9930",
       "direction": "up"
     },
     {
+      "rank": 13,
+      "code": "123310",
+      "name": "TIGER 인버스",
+      "price": "1461",
+      "direction": "down"
+    },
+    {
       "rank": 14,
-      "code": "232080",
-      "name": "TIGER 코스닥150",
-      "price": "11935",
+      "code": "Q700036",
+      "name": "하나 인버스 2X 반도체 ETN",
+      "price": "3045",
       "direction": "down"
     },
     {
       "rank": 15,
-      "code": "489250",
-      "name": "KODEX 미국배당다우존스",
-      "price": "12250",
+      "code": "089860",
+      "name": "롯데렌탈",
+      "price": "58200",
       "direction": "down"
     },
     {
       "rank": 16,
-      "code": "448710",
-      "name": "코츠테크놀로지",
-      "price": "11570",
+      "code": "481060",
+      "name": "KODEX 미국30년국채타겟커버드콜(합성 H)",
+      "price": "7200",
       "direction": "up"
     },
     {
       "rank": 17,
-      "code": "458730",
-      "name": "TIGER 미국배당다우존스",
-      "price": "14255",
-      "direction": "down"
+      "code": "Q530107",
+      "name": "삼성 인버스 2X 코스닥150 선물 ETN",
+      "price": "1885",
+      "direction": "up"
     },
     {
       "rank": 18,
-      "code": "034830",
-      "name": "한국토지신탁",
-      "price": "992",
+      "code": "252420",
+      "name": "RISE 200선물인버스2X",
+      "price": "123",
       "direction": "down"
     },
     {
       "rank": 19,
-      "code": "250780",
-      "name": "TIGER 코스닥150선물인버스",
-      "price": "2655",
-      "direction": "up"
+      "code": "480030",
+      "name": "ACE 미국500데일리타겟커버드콜(합성)",
+      "price": "8035",
+      "direction": "down"
     },
     {
       "rank": 20,
-      "code": "0193T0",
-      "name": "KODEX SK하이닉스단일종목레버리지",
-      "price": "3945",
-      "direction": "up"
+      "code": "232080",
+      "name": "TIGER 코스닥150",
+      "price": "11930",
+      "direction": "down"
     }
   ],
   "kospi_institute_sell": [
@@ -434,141 +434,141 @@
       "rank": 1,
       "code": "252670",
       "name": "KODEX 200선물인버스2X",
-      "price": "117",
-      "direction": "up"
+      "price": "115",
+      "direction": "down"
     },
     {
       "rank": 2,
-      "code": "252710",
-      "name": "TIGER 200선물인버스2X",
-      "price": "128",
-      "direction": "up"
+      "code": "114800",
+      "name": "KODEX 인버스",
+      "price": "1315",
+      "direction": "down"
     },
     {
       "rank": 3,
-      "code": "114800",
-      "name": "KODEX 인버스",
-      "price": "1325",
-      "direction": "down"
+      "code": "251340",
+      "name": "KODEX 코스닥150선물인버스",
+      "price": "2655",
+      "direction": "up"
     },
     {
       "rank": 4,
       "code": "000700",
       "name": "유수홀딩스",
-      "price": "12840",
+      "price": "12830",
       "direction": "up"
     },
     {
       "rank": 5,
-      "code": "123310",
-      "name": "TIGER 인버스",
-      "price": "1473",
+      "code": "Q520099",
+      "name": "미래에셋 인버스 2X 반도체 ETN",
+      "price": "4710",
       "direction": "down"
     },
     {
       "rank": 6,
-      "code": "251340",
-      "name": "KODEX 코스닥150선물인버스",
-      "price": "2665",
+      "code": "271050",
+      "name": "KODEX WTI원유선물인버스(H)",
+      "price": "1967",
       "direction": "up"
     },
     {
       "rank": 7,
-      "code": "089860",
-      "name": "롯데렌탈",
-      "price": "58300",
-      "direction": "up"
+      "code": "0197X0",
+      "name": "SOL SK하이닉스선물단일종목인버스2X",
+      "price": "8230",
+      "direction": "down"
     },
     {
       "rank": 8,
-      "code": "271050",
-      "name": "KODEX WTI원유선물인버스(H)",
-      "price": "1966",
+      "code": "Q520057",
+      "name": "미래에셋 인버스 2X 코스닥150 선물 ETN",
+      "price": "1889",
       "direction": "up"
     },
     {
       "rank": 9,
-      "code": "462330",
-      "name": "KODEX 2차전지산업레버리지",
-      "price": "749",
+      "code": "008970",
+      "name": "KBI동양철관",
+      "price": "1461",
       "direction": "up"
     },
     {
       "rank": 10,
-      "code": "424960",
-      "name": "스마트레이더시스템",
-      "price": "3705",
+      "code": "345290",
+      "name": "영광와이케이엠씨",
+      "price": "9510",
       "direction": "up"
     },
     {
       "rank": 11,
-      "code": "0219E0",
-      "name": "KODEX 200커버드콜액티브",
-      "price": "5562",
+      "code": "412570",
+      "name": "TIGER 2차전지TOP10레버리지",
+      "price": "880",
       "direction": "up"
     },
     {
       "rank": 12,
-      "code": "Q530031",
-      "name": "삼성 레버리지 WTI원유 선물 ETN",
-      "price": "2175",
-      "direction": "down"
-    },
-    {
-      "rank": 13,
       "code": "0162M0",
       "name": "KODEX 금융채1~2년(AA-이상)PLUS액티브",
       "price": "9930",
       "direction": "up"
     },
     {
+      "rank": 13,
+      "code": "123310",
+      "name": "TIGER 인버스",
+      "price": "1461",
+      "direction": "down"
+    },
+    {
       "rank": 14,
-      "code": "232080",
-      "name": "TIGER 코스닥150",
-      "price": "11935",
+      "code": "Q700036",
+      "name": "하나 인버스 2X 반도체 ETN",
+      "price": "3045",
       "direction": "down"
     },
     {
       "rank": 15,
-      "code": "489250",
-      "name": "KODEX 미국배당다우존스",
-      "price": "12250",
+      "code": "089860",
+      "name": "롯데렌탈",
+      "price": "58200",
       "direction": "down"
     },
     {
       "rank": 16,
-      "code": "448710",
-      "name": "코츠테크놀로지",
-      "price": "11570",
+      "code": "481060",
+      "name": "KODEX 미국30년국채타겟커버드콜(합성 H)",
+      "price": "7200",
       "direction": "up"
     },
     {
       "rank": 17,
-      "code": "458730",
-      "name": "TIGER 미국배당다우존스",
-      "price": "14255",
-      "direction": "down"
+      "code": "Q530107",
+      "name": "삼성 인버스 2X 코스닥150 선물 ETN",
+      "price": "1885",
+      "direction": "up"
     },
     {
       "rank": 18,
-      "code": "034830",
-      "name": "한국토지신탁",
-      "price": "992",
+      "code": "252420",
+      "name": "RISE 200선물인버스2X",
+      "price": "123",
       "direction": "down"
     },
     {
       "rank": 19,
-      "code": "250780",
-      "name": "TIGER 코스닥150선물인버스",
-      "price": "2655",
-      "direction": "up"
+      "code": "480030",
+      "name": "ACE 미국500데일리타겟커버드콜(합성)",
+      "price": "8035",
+      "direction": "down"
     },
     {
       "rank": 20,
-      "code": "0193T0",
-      "name": "KODEX SK하이닉스단일종목레버리지",
-      "price": "3945",
-      "direction": "up"
+      "code": "232080",
+      "name": "TIGER 코스닥150",
+      "price": "11930",
+      "direction": "down"
     }
   ],
   "kospi_foreigner": [
@@ -576,140 +576,140 @@
       "rank": 1,
       "code": "252670",
       "name": "KODEX 200선물인버스2X",
-      "price": "117",
-      "direction": "up"
+      "price": "115",
+      "direction": "down"
     },
     {
       "rank": 2,
       "code": "114800",
       "name": "KODEX 인버스",
-      "price": "1325",
+      "price": "1315",
       "direction": "down"
     },
     {
       "rank": 3,
       "code": "252710",
       "name": "TIGER 200선물인버스2X",
-      "price": "128",
-      "direction": "up"
+      "price": "125",
+      "direction": "down"
     },
     {
       "rank": 4,
-      "code": "462330",
-      "name": "KODEX 2차전지산업레버리지",
-      "price": "749",
-      "direction": "up"
+      "code": "233740",
+      "name": "KODEX 코스닥150레버리지",
+      "price": "4360",
+      "direction": "down"
     },
     {
       "rank": 5,
-      "code": "233740",
-      "name": "KODEX 코스닥150레버리지",
-      "price": "4340",
-      "direction": "down"
+      "code": "462330",
+      "name": "KODEX 2차전지산업레버리지",
+      "price": "756",
+      "direction": "up"
     },
     {
       "rank": 6,
       "code": "251340",
       "name": "KODEX 코스닥150선물인버스",
-      "price": "2665",
+      "price": "2655",
       "direction": "up"
     },
     {
       "rank": 7,
+      "code": "008970",
+      "name": "KBI동양철관",
+      "price": "1461",
+      "direction": "up"
+    },
+    {
+      "rank": 8,
+      "code": "229200",
+      "name": "KODEX 코스닥150",
+      "price": "11710",
+      "direction": "down"
+    },
+    {
+      "rank": 9,
+      "code": "0193T0",
+      "name": "KODEX SK하이닉스단일종목레버리지",
+      "price": "4065",
+      "direction": "up"
+    },
+    {
+      "rank": 10,
+      "code": "Q530107",
+      "name": "삼성 인버스 2X 코스닥150 선물 ETN",
+      "price": "1885",
+      "direction": "up"
+    },
+    {
+      "rank": 11,
       "code": "360750",
       "name": "TIGER 미국S&P500",
       "price": "23220",
       "direction": "down"
     },
     {
-      "rank": 8,
-      "code": "229200",
-      "name": "KODEX 코스닥150",
-      "price": "11700",
-      "direction": "down"
-    },
-    {
-      "rank": 9,
-      "code": "008970",
-      "name": "KBI동양철관",
-      "price": "1306",
+      "rank": 12,
+      "code": "122630",
+      "name": "KODEX 레버리지",
+      "price": "51225",
       "direction": "up"
     },
     {
-      "rank": 10,
+      "rank": 13,
       "code": "379800",
       "name": "KODEX 미국S&P500",
       "price": "21050",
       "direction": "down"
     },
     {
-      "rank": 11,
-      "code": "379810",
-      "name": "KODEX 미국나스닥100",
-      "price": "23125",
-      "direction": "down"
-    },
-    {
-      "rank": 12,
-      "code": "Q530107",
-      "name": "삼성 인버스 2X 코스닥150 선물 ETN",
-      "price": "1887",
-      "direction": "up"
-    },
-    {
-      "rank": 13,
-      "code": "0193T0",
-      "name": "KODEX SK하이닉스단일종목레버리지",
-      "price": "3945",
-      "direction": "up"
-    },
-    {
       "rank": 14,
-      "code": "122630",
-      "name": "KODEX 레버리지",
-      "price": "50380",
-      "direction": "up"
+      "code": "0197X0",
+      "name": "SOL SK하이닉스선물단일종목인버스2X",
+      "price": "8230",
+      "direction": "down"
     },
     {
       "rank": 15,
-      "code": "462860",
-      "name": "더즌",
-      "price": "2995",
-      "direction": "up"
+      "code": "379810",
+      "name": "KODEX 미국나스닥100",
+      "price": "23195",
+      "direction": "down"
     },
     {
       "rank": 16,
-      "code": "289080",
-      "name": "SV인베스트먼트",
-      "price": "2880",
-      "direction": "down"
+      "code": "462860",
+      "name": "더즌",
+      "price": "2980",
+      "direction": "up"
     },
     {
       "rank": 17,
-      "code": "0197X0",
-      "name": "SOL SK하이닉스선물단일종목인버스2X",
-      "price": "8460",
-      "direction": "down"
+      "code": "069500",
+      "name": "KODEX 200",
+      "price": "78300",
+      "direction": "up"
     },
     {
       "rank": 18,
-      "code": "0195S0",
-      "name": "TIGER SK하이닉스단일종목레버리지",
-      "price": "3350",
+      "code": "488080",
+      "name": "TIGER 반도체TOP10레버리지",
+      "price": "13545",
       "direction": "up"
     },
     {
       "rank": 19,
-      "code": "004540",
-      "name": "깨끗한나라",
-      "price": "1897",
+      "code": "0195S0",
+      "name": "TIGER SK하이닉스단일종목레버리지",
+      "price": "3445",
       "direction": "up"
     },
     {
       "rank": 20,
-      "code": "0148J0",
-      "name": "TIGER 코리아휴머노이드로봇산업",
-      "price": "9805",
+      "code": "Q520099",
+      "name": "미래에셋 인버스 2X 반도체 ETN",
+      "price": "4710",
       "direction": "down"
     }
   ],
@@ -718,141 +718,141 @@
       "rank": 1,
       "code": "252670",
       "name": "KODEX 200선물인버스2X",
-      "price": "117",
-      "direction": "up"
+      "price": "115",
+      "direction": "down"
     },
     {
       "rank": 2,
-      "code": "252710",
-      "name": "TIGER 200선물인버스2X",
-      "price": "128",
-      "direction": "up"
+      "code": "114800",
+      "name": "KODEX 인버스",
+      "price": "1315",
+      "direction": "down"
     },
     {
       "rank": 3,
-      "code": "114800",
-      "name": "KODEX 인버스",
-      "price": "1326",
-      "direction": "down"
+      "code": "251340",
+      "name": "KODEX 코스닥150선물인버스",
+      "price": "2655",
+      "direction": "up"
     },
     {
       "rank": 4,
       "code": "000700",
       "name": "유수홀딩스",
-      "price": "12840",
+      "price": "12830",
       "direction": "up"
     },
     {
       "rank": 5,
-      "code": "123310",
-      "name": "TIGER 인버스",
-      "price": "1473",
+      "code": "Q520099",
+      "name": "미래에셋 인버스 2X 반도체 ETN",
+      "price": "4710",
       "direction": "down"
     },
     {
       "rank": 6,
-      "code": "251340",
-      "name": "KODEX 코스닥150선물인버스",
-      "price": "2665",
+      "code": "271050",
+      "name": "KODEX WTI원유선물인버스(H)",
+      "price": "1967",
       "direction": "up"
     },
     {
       "rank": 7,
-      "code": "089860",
-      "name": "롯데렌탈",
-      "price": "58300",
-      "direction": "up"
+      "code": "0197X0",
+      "name": "SOL SK하이닉스선물단일종목인버스2X",
+      "price": "8230",
+      "direction": "down"
     },
     {
       "rank": 8,
-      "code": "271050",
-      "name": "KODEX WTI원유선물인버스(H)",
-      "price": "1966",
+      "code": "Q520057",
+      "name": "미래에셋 인버스 2X 코스닥150 선물 ETN",
+      "price": "1889",
       "direction": "up"
     },
     {
       "rank": 9,
-      "code": "462330",
-      "name": "KODEX 2차전지산업레버리지",
-      "price": "749",
+      "code": "008970",
+      "name": "KBI동양철관",
+      "price": "1461",
       "direction": "up"
     },
     {
       "rank": 10,
-      "code": "424960",
-      "name": "스마트레이더시스템",
-      "price": "3705",
+      "code": "345290",
+      "name": "영광와이케이엠씨",
+      "price": "9510",
       "direction": "up"
     },
     {
       "rank": 11,
-      "code": "0219E0",
-      "name": "KODEX 200커버드콜액티브",
-      "price": "5562",
+      "code": "412570",
+      "name": "TIGER 2차전지TOP10레버리지",
+      "price": "880",
       "direction": "up"
     },
     {
       "rank": 12,
-      "code": "Q530031",
-      "name": "삼성 레버리지 WTI원유 선물 ETN",
-      "price": "2175",
-      "direction": "down"
-    },
-    {
-      "rank": 13,
       "code": "0162M0",
       "name": "KODEX 금융채1~2년(AA-이상)PLUS액티브",
       "price": "9930",
       "direction": "up"
     },
     {
+      "rank": 13,
+      "code": "123310",
+      "name": "TIGER 인버스",
+      "price": "1461",
+      "direction": "down"
+    },
+    {
       "rank": 14,
-      "code": "232080",
-      "name": "TIGER 코스닥150",
-      "price": "11935",
+      "code": "Q700036",
+      "name": "하나 인버스 2X 반도체 ETN",
+      "price": "3045",
       "direction": "down"
     },
     {
       "rank": 15,
-      "code": "489250",
-      "name": "KODEX 미국배당다우존스",
-      "price": "12250",
+      "code": "089860",
+      "name": "롯데렌탈",
+      "price": "58200",
       "direction": "down"
     },
     {
       "rank": 16,
-      "code": "448710",
-      "name": "코츠테크놀로지",
-      "price": "11570",
+      "code": "481060",
+      "name": "KODEX 미국30년국채타겟커버드콜(합성 H)",
+      "price": "7200",
       "direction": "up"
     },
     {
       "rank": 17,
-      "code": "458730",
-      "name": "TIGER 미국배당다우존스",
-      "price": "14255",
-      "direction": "down"
+      "code": "Q530107",
+      "name": "삼성 인버스 2X 코스닥150 선물 ETN",
+      "price": "1885",
+      "direction": "up"
     },
     {
       "rank": 18,
-      "code": "034830",
-      "name": "한국토지신탁",
-      "price": "992",
+      "code": "252420",
+      "name": "RISE 200선물인버스2X",
+      "price": "123",
       "direction": "down"
     },
     {
       "rank": 19,
-      "code": "250780",
-      "name": "TIGER 코스닥150선물인버스",
-      "price": "2655",
-      "direction": "up"
+      "code": "480030",
+      "name": "ACE 미국500데일리타겟커버드콜(합성)",
+      "price": "8035",
+      "direction": "down"
     },
     {
       "rank": 20,
-      "code": "0193T0",
-      "name": "KODEX SK하이닉스단일종목레버리지",
-      "price": "3945",
-      "direction": "up"
+      "code": "232080",
+      "name": "TIGER 코스닥150",
+      "price": "11930",
+      "direction": "down"
     }
   ],
   "kospi": [
@@ -860,140 +860,140 @@
       "rank": 1,
       "code": "252670",
       "name": "KODEX 200선물인버스2X",
-      "price": "117",
-      "direction": "up"
+      "price": "115",
+      "direction": "down"
     },
     {
       "rank": 2,
       "code": "114800",
       "name": "KODEX 인버스",
-      "price": "1325",
+      "price": "1315",
       "direction": "down"
     },
     {
       "rank": 3,
       "code": "252710",
       "name": "TIGER 200선물인버스2X",
-      "price": "128",
-      "direction": "up"
+      "price": "125",
+      "direction": "down"
     },
     {
       "rank": 4,
-      "code": "462330",
-      "name": "KODEX 2차전지산업레버리지",
-      "price": "749",
-      "direction": "up"
+      "code": "233740",
+      "name": "KODEX 코스닥150레버리지",
+      "price": "4360",
+      "direction": "down"
     },
     {
       "rank": 5,
-      "code": "233740",
-      "name": "KODEX 코스닥150레버리지",
-      "price": "4340",
-      "direction": "down"
+      "code": "462330",
+      "name": "KODEX 2차전지산업레버리지",
+      "price": "756",
+      "direction": "up"
     },
     {
       "rank": 6,
       "code": "251340",
       "name": "KODEX 코스닥150선물인버스",
-      "price": "2665",
+      "price": "2655",
       "direction": "up"
     },
     {
       "rank": 7,
+      "code": "008970",
+      "name": "KBI동양철관",
+      "price": "1461",
+      "direction": "up"
+    },
+    {
+      "rank": 8,
+      "code": "229200",
+      "name": "KODEX 코스닥150",
+      "price": "11710",
+      "direction": "down"
+    },
+    {
+      "rank": 9,
+      "code": "0193T0",
+      "name": "KODEX SK하이닉스단일종목레버리지",
+      "price": "4065",
+      "direction": "up"
+    },
+    {
+      "rank": 10,
+      "code": "Q530107",
+      "name": "삼성 인버스 2X 코스닥150 선물 ETN",
+      "price": "1885",
+      "direction": "up"
+    },
+    {
+      "rank": 11,
       "code": "360750",
       "name": "TIGER 미국S&P500",
       "price": "23220",
       "direction": "down"
     },
     {
-      "rank": 8,
-      "code": "229200",
-      "name": "KODEX 코스닥150",
-      "price": "11700",
-      "direction": "down"
-    },
-    {
-      "rank": 9,
-      "code": "008970",
-      "name": "KBI동양철관",
-      "price": "1306",
+      "rank": 12,
+      "code": "122630",
+      "name": "KODEX 레버리지",
+      "price": "51225",
       "direction": "up"
     },
     {
-      "rank": 10,
+      "rank": 13,
       "code": "379800",
       "name": "KODEX 미국S&P500",
       "price": "21050",
       "direction": "down"
     },
     {
-      "rank": 11,
-      "code": "379810",
-      "name": "KODEX 미국나스닥100",
-      "price": "23125",
-      "direction": "down"
-    },
-    {
-      "rank": 12,
-      "code": "Q530107",
-      "name": "삼성 인버스 2X 코스닥150 선물 ETN",
-      "price": "1887",
-      "direction": "up"
-    },
-    {
-      "rank": 13,
-      "code": "0193T0",
-      "name": "KODEX SK하이닉스단일종목레버리지",
-      "price": "3945",
-      "direction": "up"
-    },
-    {
       "rank": 14,
-      "code": "122630",
-      "name": "KODEX 레버리지",
-      "price": "50380",
-      "direction": "up"
+      "code": "0197X0",
+      "name": "SOL SK하이닉스선물단일종목인버스2X",
+      "price": "8230",
+      "direction": "down"
     },
     {
       "rank": 15,
-      "code": "462860",
-      "name": "더즌",
-      "price": "2995",
-      "direction": "up"
+      "code": "379810",
+      "name": "KODEX 미국나스닥100",
+      "price": "23195",
+      "direction": "down"
     },
     {
       "rank": 16,
-      "code": "289080",
-      "name": "SV인베스트먼트",
-      "price": "2880",
-      "direction": "down"
+      "code": "462860",
+      "name": "더즌",
+      "price": "2980",
+      "direction": "up"
     },
     {
       "rank": 17,
-      "code": "0197X0",
-      "name": "SOL SK하이닉스선물단일종목인버스2X",
-      "price": "8460",
-      "direction": "down"
+      "code": "069500",
+      "name": "KODEX 200",
+      "price": "78300",
+      "direction": "up"
     },
     {
       "rank": 18,
-      "code": "0195S0",
-      "name": "TIGER SK하이닉스단일종목레버리지",
-      "price": "3350",
+      "code": "488080",
+      "name": "TIGER 반도체TOP10레버리지",
+      "price": "13545",
       "direction": "up"
     },
     {
       "rank": 19,
-      "code": "004540",
-      "name": "깨끗한나라",
-      "price": "1897",
+      "code": "0195S0",
+      "name": "TIGER SK하이닉스단일종목레버리지",
+      "price": "3445",
       "direction": "up"
     },
     {
       "rank": 20,
-      "code": "0148J0",
-      "name": "TIGER 코리아휴머노이드로봇산업",
-      "price": "9805",
+      "code": "Q520099",
+      "name": "미래에셋 인버스 2X 반도체 ETN",
+      "price": "4710",
       "direction": "down"
     }
   ],
