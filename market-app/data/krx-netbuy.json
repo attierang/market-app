@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T09:29:43.406Z",
+  "updated_at": "2026-12-17T13:55:34.289Z",
   "date": "20261217",
   "source": "KIS API",
   "note": "외국인/기관 순매수·순매도 상위 (KOSPI)",
@@ -41,30 +41,30 @@
     },
     {
       "rank": 6,
-      "code": "251340",
-      "name": "KODEX 코스닥150선물인버스",
-      "price": "2600",
-      "direction": "down"
-    },
-    {
-      "rank": 7,
       "code": "229200",
       "name": "KODEX 코스닥150",
       "price": "11940",
       "direction": "up"
     },
     {
+      "rank": 7,
+      "code": "251340",
+      "name": "KODEX 코스닥150선물인버스",
+      "price": "2600",
+      "direction": "down"
+    },
+    {
       "rank": 8,
       "code": "008970",
       "name": "KBI동양철관",
-      "price": "1401",
+      "price": "1406",
       "direction": "down"
     },
     {
       "rank": 9,
       "code": "419050",
       "name": "삼기에너지솔루션즈",
-      "price": "1765",
+      "price": "1760",
       "direction": "up"
     },
     {
@@ -106,21 +106,21 @@
       "rank": 15,
       "code": "027360",
       "name": "아주IB투자",
-      "price": "4165",
+      "price": "4140",
       "direction": "up"
     },
     {
       "rank": 16,
-      "code": "379810",
-      "name": "KODEX 미국나스닥100",
-      "price": "23645",
+      "code": "005930",
+      "name": "삼성전자",
+      "price": "180800",
       "direction": "up"
     },
     {
       "rank": 17,
-      "code": "005930",
-      "name": "삼성전자",
-      "price": "180400",
+      "code": "379810",
+      "name": "KODEX 미국나스닥100",
+      "price": "23645",
       "direction": "up"
     },
     {
@@ -134,14 +134,14 @@
       "rank": 19,
       "code": "090710",
       "name": "휴림로봇",
-      "price": "7480",
+      "price": "7550",
       "direction": "up"
     },
     {
       "rank": 20,
       "code": "0091L0",
       "name": "엔키화이트햇",
-      "price": "81300",
+      "price": "81500",
       "direction": "up"
     }
   ],
@@ -183,30 +183,30 @@
     },
     {
       "rank": 6,
-      "code": "251340",
-      "name": "KODEX 코스닥150선물인버스",
-      "price": "2600",
-      "direction": "down"
-    },
-    {
-      "rank": 7,
       "code": "229200",
       "name": "KODEX 코스닥150",
       "price": "11940",
       "direction": "up"
     },
     {
+      "rank": 7,
+      "code": "251340",
+      "name": "KODEX 코스닥150선물인버스",
+      "price": "2600",
+      "direction": "down"
+    },
+    {
       "rank": 8,
       "code": "008970",
       "name": "KBI동양철관",
-      "price": "1401",
+      "price": "1406",
       "direction": "down"
     },
     {
       "rank": 9,
       "code": "419050",
       "name": "삼기에너지솔루션즈",
-      "price": "1765",
+      "price": "1760",
       "direction": "up"
     },
     {
@@ -248,21 +248,21 @@
       "rank": 15,
       "code": "027360",
       "name": "아주IB투자",
-      "price": "4165",
+      "price": "4140",
       "direction": "up"
     },
     {
       "rank": 16,
-      "code": "379810",
-      "name": "KODEX 미국나스닥100",
-      "price": "23645",
+      "code": "005930",
+      "name": "삼성전자",
+      "price": "180800",
       "direction": "up"
     },
     {
       "rank": 17,
-      "code": "005930",
-      "name": "삼성전자",
-      "price": "180400",
+      "code": "379810",
+      "name": "KODEX 미국나스닥100",
+      "price": "23645",
       "direction": "up"
     },
     {
@@ -276,14 +276,14 @@
       "rank": 19,
       "code": "090710",
       "name": "휴림로봇",
-      "price": "7480",
+      "price": "7550",
       "direction": "up"
     },
     {
       "rank": 20,
       "code": "0091L0",
       "name": "엔키화이트햇",
-      "price": "81300",
+      "price": "81500",
       "direction": "up"
     }
   ],
@@ -609,30 +609,30 @@
     },
     {
       "rank": 6,
-      "code": "251340",
-      "name": "KODEX 코스닥150선물인버스",
-      "price": "2600",
-      "direction": "down"
-    },
-    {
-      "rank": 7,
       "code": "229200",
       "name": "KODEX 코스닥150",
       "price": "11940",
       "direction": "up"
     },
     {
+      "rank": 7,
+      "code": "251340",
+      "name": "KODEX 코스닥150선물인버스",
+      "price": "2600",
+      "direction": "down"
+    },
+    {
       "rank": 8,
       "code": "008970",
       "name": "KBI동양철관",
-      "price": "1401",
+      "price": "1406",
       "direction": "down"
     },
     {
       "rank": 9,
       "code": "419050",
       "name": "삼기에너지솔루션즈",
-      "price": "1765",
+      "price": "1760",
       "direction": "up"
     },
     {
@@ -674,21 +674,21 @@
       "rank": 15,
       "code": "027360",
       "name": "아주IB투자",
-      "price": "4165",
+      "price": "4140",
       "direction": "up"
     },
     {
       "rank": 16,
-      "code": "379810",
-      "name": "KODEX 미국나스닥100",
-      "price": "23645",
+      "code": "005930",
+      "name": "삼성전자",
+      "price": "180800",
       "direction": "up"
     },
     {
       "rank": 17,
-      "code": "005930",
-      "name": "삼성전자",
-      "price": "180400",
+      "code": "379810",
+      "name": "KODEX 미국나스닥100",
+      "price": "23645",
       "direction": "up"
     },
     {
@@ -702,14 +702,14 @@
       "rank": 19,
       "code": "090710",
       "name": "휴림로봇",
-      "price": "7480",
+      "price": "7550",
       "direction": "up"
     },
     {
       "rank": 20,
       "code": "0091L0",
       "name": "엔키화이트햇",
-      "price": "81300",
+      "price": "81500",
       "direction": "up"
     }
   ],
@@ -893,30 +893,30 @@
     },
     {
       "rank": 6,
-      "code": "251340",
-      "name": "KODEX 코스닥150선물인버스",
-      "price": "2600",
-      "direction": "down"
-    },
-    {
-      "rank": 7,
       "code": "229200",
       "name": "KODEX 코스닥150",
       "price": "11940",
       "direction": "up"
     },
     {
+      "rank": 7,
+      "code": "251340",
+      "name": "KODEX 코스닥150선물인버스",
+      "price": "2600",
+      "direction": "down"
+    },
+    {
       "rank": 8,
       "code": "008970",
       "name": "KBI동양철관",
-      "price": "1401",
+      "price": "1406",
       "direction": "down"
     },
     {
       "rank": 9,
       "code": "419050",
       "name": "삼기에너지솔루션즈",
-      "price": "1765",
+      "price": "1760",
       "direction": "up"
     },
     {
@@ -958,21 +958,21 @@
       "rank": 15,
       "code": "027360",
       "name": "아주IB투자",
-      "price": "4165",
+      "price": "4140",
       "direction": "up"
     },
     {
       "rank": 16,
-      "code": "379810",
-      "name": "KODEX 미국나스닥100",
-      "price": "23645",
+      "code": "005930",
+      "name": "삼성전자",
+      "price": "180800",
       "direction": "up"
     },
     {
       "rank": 17,
-      "code": "005930",
-      "name": "삼성전자",
-      "price": "180400",
+      "code": "379810",
+      "name": "KODEX 미국나스닥100",
+      "price": "23645",
       "direction": "up"
     },
     {
@@ -986,14 +986,14 @@
       "rank": 19,
       "code": "090710",
       "name": "휴림로봇",
-      "price": "7480",
+      "price": "7550",
       "direction": "up"
     },
     {
       "rank": 20,
       "code": "0091L0",
       "name": "엔키화이트햇",
-      "price": "81300",
+      "price": "81500",
       "direction": "up"
     }
   ],
