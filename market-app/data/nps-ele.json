@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T13:58:10.602Z",
+  "updated_at": "2026-12-17T22:39:02.513Z",
   "count": 50,
   "data": [
     {
@@ -360,10 +360,10 @@
       "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
       "rcept_dt": "20261105",
       "flr_nm": "국민연금공단",
-      "ratio": 0,
-      "change": 0,
-      "stock_count": 0,
-      "type": "buy"
+      "ratio": 14.38,
+      "change": -4.88,
+      "stock_count": 1904761,
+      "type": "sell"
     },
     {
       "corp_name": "팬오션",
