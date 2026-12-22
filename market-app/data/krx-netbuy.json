@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T09:58:01.620Z",
+  "updated_at": "2026-12-22T14:44:36.180Z",
   "date": "20261222",
   "source": "KIS API",
   "note": "외국인/기관 순매수·순매도 상위 (KOSPI)",
@@ -27,17 +27,17 @@
     },
     {
       "rank": 4,
+      "code": "273940",
+      "name": "데스틴파워",
+      "price": "7920",
+      "direction": "up"
+    },
+    {
+      "rank": 5,
       "code": "233740",
       "name": "KODEX 코스닥150레버리지",
       "price": "4470",
       "direction": "down"
-    },
-    {
-      "rank": 5,
-      "code": "273940",
-      "name": "데스틴파워",
-      "price": "7970",
-      "direction": "up"
     },
     {
       "rank": 6,
@@ -57,7 +57,7 @@
       "rank": 8,
       "code": "054920",
       "name": "한컴위드",
-      "price": "8100",
+      "price": "8210",
       "direction": "up"
     },
     {
@@ -78,7 +78,7 @@
       "rank": 11,
       "code": "271160",
       "name": "하나에어로",
-      "price": "8870",
+      "price": "8620",
       "direction": "up"
     },
     {
@@ -99,7 +99,7 @@
       "rank": 14,
       "code": "008970",
       "name": "KBI동양철관",
-      "price": "1298",
+      "price": "1292",
       "direction": "down"
     },
     {
@@ -111,16 +111,16 @@
     },
     {
       "rank": 16,
-      "code": "Q530107",
-      "name": "삼성 인버스 2X 코스닥150 선물 ETN",
-      "price": "1820",
+      "code": "203650",
+      "name": "드림시큐리티",
+      "price": "3830",
       "direction": "up"
     },
     {
       "rank": 17,
-      "code": "203650",
-      "name": "드림시큐리티",
-      "price": "3840",
+      "code": "Q530107",
+      "name": "삼성 인버스 2X 코스닥150 선물 ETN",
+      "price": "1820",
       "direction": "up"
     },
     {
@@ -134,14 +134,14 @@
       "rank": 19,
       "code": "005930",
       "name": "삼성전자",
-      "price": "178200",
+      "price": "177600",
       "direction": "down"
     },
     {
       "rank": 20,
       "code": "493410",
       "name": "넥스아이",
-      "price": "6000",
+      "price": "6050",
       "direction": "up"
     }
   ],
@@ -169,17 +169,17 @@
     },
     {
       "rank": 4,
+      "code": "273940",
+      "name": "데스틴파워",
+      "price": "7920",
+      "direction": "up"
+    },
+    {
+      "rank": 5,
       "code": "233740",
       "name": "KODEX 코스닥150레버리지",
       "price": "4470",
       "direction": "down"
-    },
-    {
-      "rank": 5,
-      "code": "273940",
-      "name": "데스틴파워",
-      "price": "7970",
-      "direction": "up"
     },
     {
       "rank": 6,
@@ -199,7 +199,7 @@
       "rank": 8,
       "code": "054920",
       "name": "한컴위드",
-      "price": "8100",
+      "price": "8210",
       "direction": "up"
     },
     {
@@ -220,7 +220,7 @@
       "rank": 11,
       "code": "271160",
       "name": "하나에어로",
-      "price": "8870",
+      "price": "8620",
       "direction": "up"
     },
     {
@@ -241,7 +241,7 @@
       "rank": 14,
       "code": "008970",
       "name": "KBI동양철관",
-      "price": "1298",
+      "price": "1292",
       "direction": "down"
     },
     {
@@ -253,16 +253,16 @@
     },
     {
       "rank": 16,
-      "code": "Q530107",
-      "name": "삼성 인버스 2X 코스닥150 선물 ETN",
-      "price": "1820",
+      "code": "203650",
+      "name": "드림시큐리티",
+      "price": "3830",
       "direction": "up"
     },
     {
       "rank": 17,
-      "code": "203650",
-      "name": "드림시큐리티",
-      "price": "3840",
+      "code": "Q530107",
+      "name": "삼성 인버스 2X 코스닥150 선물 ETN",
+      "price": "1820",
       "direction": "up"
     },
     {
@@ -276,14 +276,14 @@
       "rank": 19,
       "code": "005930",
       "name": "삼성전자",
-      "price": "178200",
+      "price": "177600",
       "direction": "down"
     },
     {
       "rank": 20,
       "code": "493410",
       "name": "넥스아이",
-      "price": "6000",
+      "price": "6050",
       "direction": "up"
     }
   ],
@@ -411,8 +411,8 @@
       "rank": 18,
       "code": "007820",
       "name": "엠엑스로보틱스",
-      "price": "3160",
-      "direction": "up"
+      "price": "3130",
+      "direction": "down"
     },
     {
       "rank": 19,
@@ -553,8 +553,8 @@
       "rank": 18,
       "code": "007820",
       "name": "엠엑스로보틱스",
-      "price": "3160",
-      "direction": "up"
+      "price": "3130",
+      "direction": "down"
     },
     {
       "rank": 19,
@@ -595,17 +595,17 @@
     },
     {
       "rank": 4,
+      "code": "273940",
+      "name": "데스틴파워",
+      "price": "7920",
+      "direction": "up"
+    },
+    {
+      "rank": 5,
       "code": "233740",
       "name": "KODEX 코스닥150레버리지",
       "price": "4470",
       "direction": "down"
-    },
-    {
-      "rank": 5,
-      "code": "273940",
-      "name": "데스틴파워",
-      "price": "7970",
-      "direction": "up"
     },
     {
       "rank": 6,
@@ -625,7 +625,7 @@
       "rank": 8,
       "code": "054920",
       "name": "한컴위드",
-      "price": "8100",
+      "price": "8210",
       "direction": "up"
     },
     {
@@ -646,7 +646,7 @@
       "rank": 11,
       "code": "271160",
       "name": "하나에어로",
-      "price": "8870",
+      "price": "8620",
       "direction": "up"
     },
     {
@@ -667,7 +667,7 @@
       "rank": 14,
       "code": "008970",
       "name": "KBI동양철관",
-      "price": "1298",
+      "price": "1292",
       "direction": "down"
     },
     {
@@ -679,16 +679,16 @@
     },
     {
       "rank": 16,
-      "code": "Q530107",
-      "name": "삼성 인버스 2X 코스닥150 선물 ETN",
-      "price": "1820",
+      "code": "203650",
+      "name": "드림시큐리티",
+      "price": "3830",
       "direction": "up"
     },
     {
       "rank": 17,
-      "code": "203650",
-      "name": "드림시큐리티",
-      "price": "3840",
+      "code": "Q530107",
+      "name": "삼성 인버스 2X 코스닥150 선물 ETN",
+      "price": "1820",
       "direction": "up"
     },
     {
@@ -702,14 +702,14 @@
       "rank": 19,
       "code": "005930",
       "name": "삼성전자",
-      "price": "178200",
+      "price": "177600",
       "direction": "down"
     },
     {
       "rank": 20,
       "code": "493410",
       "name": "넥스아이",
-      "price": "6000",
+      "price": "6050",
       "direction": "up"
     }
   ],
@@ -837,8 +837,8 @@
       "rank": 18,
       "code": "007820",
       "name": "엠엑스로보틱스",
-      "price": "3160",
-      "direction": "up"
+      "price": "3130",
+      "direction": "down"
     },
     {
       "rank": 19,
@@ -879,17 +879,17 @@
     },
     {
       "rank": 4,
+      "code": "273940",
+      "name": "데스틴파워",
+      "price": "7920",
+      "direction": "up"
+    },
+    {
+      "rank": 5,
       "code": "233740",
       "name": "KODEX 코스닥150레버리지",
       "price": "4470",
       "direction": "down"
-    },
-    {
-      "rank": 5,
-      "code": "273940",
-      "name": "데스틴파워",
-      "price": "7970",
-      "direction": "up"
     },
     {
       "rank": 6,
@@ -909,7 +909,7 @@
       "rank": 8,
       "code": "054920",
       "name": "한컴위드",
-      "price": "8100",
+      "price": "8210",
       "direction": "up"
     },
     {
@@ -930,7 +930,7 @@
       "rank": 11,
       "code": "271160",
       "name": "하나에어로",
-      "price": "8870",
+      "price": "8620",
       "direction": "up"
     },
     {
@@ -951,7 +951,7 @@
       "rank": 14,
       "code": "008970",
       "name": "KBI동양철관",
-      "price": "1298",
+      "price": "1292",
       "direction": "down"
     },
     {
@@ -963,16 +963,16 @@
     },
     {
       "rank": 16,
-      "code": "Q530107",
-      "name": "삼성 인버스 2X 코스닥150 선물 ETN",
-      "price": "1820",
+      "code": "203650",
+      "name": "드림시큐리티",
+      "price": "3830",
       "direction": "up"
     },
     {
       "rank": 17,
-      "code": "203650",
-      "name": "드림시큐리티",
-      "price": "3840",
+      "code": "Q530107",
+      "name": "삼성 인버스 2X 코스닥150 선물 ETN",
+      "price": "1820",
       "direction": "up"
     },
     {
@@ -986,14 +986,14 @@
       "rank": 19,
       "code": "005930",
       "name": "삼성전자",
-      "price": "178200",
+      "price": "177600",
       "direction": "down"
     },
     {
       "rank": 20,
       "code": "493410",
       "name": "넥스아이",
-      "price": "6000",
+      "price": "6050",
       "direction": "up"
     }
   ],
