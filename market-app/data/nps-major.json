@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T20:58:57.770Z",
+  "updated_at": "2026-12-23T06:52:38.166Z",
   "count": 50,
   "data": [
     {
@@ -327,10 +327,10 @@
       "report_nm": "주식등의대량보유상황보고서(약식)",
       "rcept_dt": "20261002",
       "flr_nm": "국민연금공단",
-      "ratio": 38.21,
-      "change": -4.26,
-      "stock_count": 937115,
-      "type": "sell"
+      "ratio": 7.382,
+      "change": 1.011,
+      "stock_count": 222331,
+      "type": "buy"
     },
     {
       "corp_name": "키움증권",
@@ -426,10 +426,10 @@
       "report_nm": "주식등의대량보유상황보고서(약식)",
       "rcept_dt": "20261002",
       "flr_nm": "국민연금공단",
-      "ratio": 33.96,
-      "change": -0.12,
-      "stock_count": 60418,
-      "type": "sell"
+      "ratio": 8.5,
+      "change": 2.16,
+      "stock_count": 1090386,
+      "type": "buy"
     },
     {
       "corp_name": "LG이노텍",

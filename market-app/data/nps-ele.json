@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T20:58:57.771Z",
+  "updated_at": "2026-12-23T06:52:38.167Z",
   "count": 50,
   "data": [
     {
@@ -184,9 +184,9 @@
       "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
       "rcept_dt": "20261202",
       "flr_nm": "국민연금공단",
-      "ratio": 20.78,
-      "change": 0.46,
-      "stock_count": 19800,
+      "ratio": 0,
+      "change": 0,
+      "stock_count": 31,
       "type": "buy"
     },
     {
@@ -371,9 +371,9 @@
       "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
       "rcept_dt": "20261110",
       "flr_nm": "국민연금공단",
-      "ratio": 20.78,
-      "change": 0.46,
-      "stock_count": 19800,
+      "ratio": 0,
+      "change": 0,
+      "stock_count": 31,
       "type": "buy"
     },
     {
@@ -459,9 +459,9 @@
       "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
       "rcept_dt": "20261030",
       "flr_nm": "국민연금공단",
-      "ratio": 20.78,
-      "change": 0.46,
-      "stock_count": 19800,
+      "ratio": 0,
+      "change": 0,
+      "stock_count": 31,
       "type": "buy"
     },
     {
