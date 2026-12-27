@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T00:18:45.411Z",
+  "updated_at": "2026-12-27T06:13:36.792Z",
   "count": 50,
   "data": [
     {
@@ -43,7 +43,7 @@
       "flr_nm": "국민연금공단",
       "ratio": 0.02,
       "change": 0,
-      "stock_count": 1499,
+      "stock_count": 490,
       "type": "buy"
     },
     {
@@ -516,7 +516,7 @@
       "flr_nm": "국민연금공단",
       "ratio": 0.02,
       "change": 0,
-      "stock_count": 1499,
+      "stock_count": 490,
       "type": "buy"
     },
     {
