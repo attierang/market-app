@@ -1,7 +1,18 @@
 {
-  "updated_at": "2026-12-30T00:55:45.269Z",
+  "updated_at": "2026-12-30T07:34:05.329Z",
   "count": 50,
   "data": [
+    {
+      "corp_name": "DB손해보험",
+      "stock_code": "005830",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_dt": "20261230",
+      "flr_nm": "국민연금공단",
+      "ratio": 0,
+      "change": 0,
+      "stock_count": 978,
+      "type": "buy"
+    },
     {
       "corp_name": "대덕전자",
       "stock_code": "353200",
@@ -539,17 +550,6 @@
       "ratio": 6.05,
       "change": 0.06,
       "stock_count": 12296,
-      "type": "buy"
-    },
-    {
-      "corp_name": "삼성E&A",
-      "stock_code": "028050",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcept_dt": "20261028",
-      "flr_nm": "국민연금공단",
-      "ratio": 0.02,
-      "change": 0,
-      "stock_count": 490,
       "type": "buy"
     }
   ]
