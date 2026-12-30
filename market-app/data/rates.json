@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T15:47:26.948Z",
+  "updated_at": "2026-12-30T20:33:34.368Z",
   "date": "2026-12-28",
   "us2y": 4.85,
   "us3y": 4.85,
@@ -25,8 +25,8 @@
   "fed_range": "4.01~4.26%",
   "iorb": 4.15,
   "onrrp_rate": 3.89,
-  "onrrp_balance": 0.725,
-  "onrrp_prev": 0.296,
+  "onrrp_balance": 0.6,
+  "onrrp_prev": 0.262,
   "rpontsyd": 0,
   "rpontsyd_prev": 0.002,
   "reserves": 2950.373,
