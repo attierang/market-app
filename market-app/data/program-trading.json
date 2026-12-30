@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-30T05:25:40.563Z",
+  "updated_at": "2026-12-30T13:02:39.980Z",
   "kospi": {
     "market": "KOSPI",
-    "buyAmt": 2101807,
-    "sellAmt": 2189693,
-    "netAmt": -87886,
-    "updatedAt": "142500"
+    "buyAmt": 3662530,
+    "sellAmt": 3523962,
+    "netAmt": 138568,
+    "updatedAt": "200500"
   },
   "kosdaq": {
     "market": "KOSDAQ",
-    "buyAmt": 1622689,
-    "sellAmt": 1590087,
-    "netAmt": 32602,
-    "updatedAt": "142400"
+    "buyAmt": 2005499,
+    "sellAmt": 1908136,
+    "netAmt": 97363,
+    "updatedAt": "200500"
   }
 }
