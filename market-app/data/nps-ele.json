@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T19:41:40.533Z",
+  "updated_at": "2027-01-02T01:01:36.358Z",
   "count": 50,
   "data": [
     {
@@ -85,9 +85,9 @@
       "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
       "rcept_dt": "20261215",
       "flr_nm": "국민연금공단",
-      "ratio": 0.02,
+      "ratio": 0,
       "change": 0,
-      "stock_count": 490,
+      "stock_count": 1784,
       "type": "buy"
     },
     {
